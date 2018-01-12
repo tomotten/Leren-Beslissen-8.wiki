@@ -22,8 +22,7 @@ Another method is to find relationships between other features, this can be done
 Before the data can be modeled all contents need to in a usable (numeric) format, to achieve this we have done the following:
 1. Change values of 'male' and 'female' in the 'sex' feature to '1' and '0', respectively.
 2. Categorize age into groups.
-3. Assign people with missing 'age' data to the most common group.
-4. Assign people with missing 'embarked' data to the most common group.
+3. Assign people with missing feature values to the most common group.
 
 * Creating additional features from the data
 
