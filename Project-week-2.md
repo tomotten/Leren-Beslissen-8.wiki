@@ -7,8 +7,9 @@
 ## Changing range of numeric features, to observe effect on accuracy
 
 ## Trying different algorithms to compare to xgboost
-* svm
-* 
+* Support vector classifier
+* Logistic regression
+*
 
 ## Create and tune more features from the data
 
