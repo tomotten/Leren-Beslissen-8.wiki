@@ -12,6 +12,7 @@
 * Logistic regression
 * K-nearest neighbors
 * Random Forest
+* Extra Trees
 
 All other algorithms except for Random Forest performed significantly worse than Xgboost, without tuning any parameters. The Random Forest sometimes showed better results than xgboost but was more inconsistent, we decided to keep using xgboost to see how much we can improve the performance.
 
