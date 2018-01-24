@@ -5,5 +5,6 @@ Running the algorithm using different parameters reveals there are still gains t
 
 ### Compare differences in results when using a neural network for classification (using Keras library)
 
-### Attempt to increase accuracy by running other classifiers over the incorrect results
+### Attempt to increase accuracy by pipe lining the result into a different classifier
 
+### Start writing our final essay and presentation
